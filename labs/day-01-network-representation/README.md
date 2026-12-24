@@ -24,5 +24,13 @@
 3. **Proper WAN interconnect** (either bridging `Coaxial` ↔ `Ethernet` in `Cloud-PT` to a router/ISP device, or connecting two routers directly via Serial/Ethernet).
 4. **Routing & network services** (static routes or a routing protocol, plus optional DHCP/DNS).
 
+## Related Notes
+- **Daily Log:** [2026-12-23 — Day 1](../../daily/2026-12-23.md)
+- **Modules:**
+  - [1.3 Network Representations and Topologies](../../modules/01-introduction-to-networks/1.3-network-representations-and-topologies.md)
+  - [1.4 Common Types of Networks](../../modules/01-introduction-to-networks/1.4-common-types-of-networks.md)
+  - [1.5 Internet Connections](../../modules/01-introduction-to-networks/1.5-internet-connections.md)
+  - [1.6 Reliable Networks](../../modules/01-introduction-to-networks/1.6-reliable-networks.md) *(next — look at the redundant links in `Central`)*
+
 ---
 Source copied from `Desktop/packet-tracer/` on 2026-12-23.
