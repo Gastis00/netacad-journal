@@ -3,7 +3,7 @@
 # netacad-journal
 
 Bitácora de estudio de Cisco Networking Academy (NetAcad) organizada **por módulos**.  
-Cada vez que trabajo una parte de un módulo, subo una entrada fechada (`YYYY-MM-DD.md`) junto con los archivos de Packet Tracer y lo que fui viendo/resolviendo en la sesión.
+Cada vez que trabajo una parte de un módulo, subo una entrada fechada (`YYYY-MM-DD.md`) junto con los archivos de Packet Tracer y los resultados técnicos de la sesión.
 
 ## Módulos trabajados
 
