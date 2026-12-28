@@ -14,6 +14,10 @@ Cada vez que trabajo una parte de un módulo, subo una entrada fechada (`YYYY-MM
   - [1.6 Reliable Networks](01-networking-today/1.6-reliable-networks/2026-12-24.md) — `2026-12-24`
   - [1.7 Network Trends](01-networking-today/1.7-network-trends/2026-12-24.md) — `2026-12-24`
   - [1.8 Network Security](01-networking-today/1.8-network-security/2026-12-24.md) — `2026-12-24`
+- [02 — Basic Switch and End Device Configuration](02-basic-switch-and-end-device-configuration/README.md)
+  - [2.1 Cisco IOS Access](02-basic-switch-and-end-device-configuration/2.1-cisco-ios-access/2026-12-27.md) — `2026-12-27`
+  - [2.2 IOS Navigation](02-basic-switch-and-end-device-configuration/2.2-ios-navigation/2026-12-27.md) — `2026-12-27`
+  - [2.3 The Command Structure](02-basic-switch-and-end-device-configuration/2.3-the-command-structure/2026-12-27.md) — `2026-12-27` *(incluye Packet Tracer `2.3.7` y `2.3.8`)*
 
 ## Otros
 
